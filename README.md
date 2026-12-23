@@ -53,7 +53,7 @@ If using Git:
 
 ```bash
 git clone https://github.com/monika-wadhwani/task-management-application
-cd <project-folder>
+cd task-management-application
 ```
 
 Alternatively, extract the provided ZIP file and open the project directory in your terminal.
