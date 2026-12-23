@@ -52,7 +52,7 @@ Follow these steps to run the application locally.
 If using Git:
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/monika-wadhwani/task-management-application
 cd <project-folder>
 ```
 
